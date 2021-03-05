@@ -1,5 +1,6 @@
 # RPG Game using Monogame
-### Student Name ID: 21807459
+### Student Name: Andrei Cruceru
+### ID: 21807459
 ### Course: BSc Data Science
 ### CO453 Lesson : Friday 11:30 Nick
 
