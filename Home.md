@@ -8,5 +8,5 @@
 ## Animations
 2. [Animations]()   
 ## Other Resources
-6. [Resource 1()
-7. [Resource 1]()
+6. [Resource 1]()
+7. [Resource 2]()
