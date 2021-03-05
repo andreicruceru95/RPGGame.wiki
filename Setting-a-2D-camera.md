@@ -9,7 +9,7 @@ To implement a moving camera, or make a camera to to follow an object, some chan
 
 There is a variety of ways to implement a moving camera. The following method allows us to move the camera and zoom in and out. The speed of the camera is adjusted by the zoom value.
 
-[Code source](https://community.monogame.net/t/simple-2d-camera/9135)
+## [Source Code and author](https://community.monogame.net/t/simple-2d-camera/9135)
 
 Create a Camera class and add the code to it.
 
@@ -102,6 +102,8 @@ private void UpdateMatrix()
         UpdateVisibleArea();
     }
 This code above is what makes the camera movement possible by adjusting the camera's matrix, and updating the visible areas.
+
+## The full code for the camera can be found here : [Source Code and author](https://community.monogame.net/t/simple-2d-camera/9135)
 
 ## Implement a moving camera that follows an object.
 
