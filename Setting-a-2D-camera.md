@@ -14,9 +14,9 @@ There is a variety of ways to implement a moving camera. The following method al
 Create a Camera class and add the code to it.
 
 ### Short description of how the camera works.
-This method will update the camera position 60 times a second. To do this, we call this method in the Update() method of the game.
+This method will update the camera position with every frame. To do this, we call this method in the Update() method of the game.
 
-public void UpdateCamera(Viewport bounds)
+    public void UpdateCamera(Viewport bounds)
     {
         Bounds = bounds.Bounds;
         UpdateMatrix();
@@ -94,7 +94,7 @@ public void UpdateCamera(Viewport bounds)
 
 The code above needs to be refactored. It adjust the speed depending on the zoom value and change the camera position by reading the keyboard input.
 
-private void UpdateMatrix()
+    private void UpdateMatrix()
     {
         Transform = Matrix.CreateTranslation(new Vector3(-Position.X, -Position.Y, 0)) *
                 Matrix.CreateScale(Zoom) *
@@ -109,12 +109,13 @@ This code above is what makes the camera movement possible by adjusting the came
 
 To implement this, all we need to do is to change the camera's position. The speed will become the object's speed and the camera position will change as the centre of the object moves.
 
-var position = Matrix.CreateTranslation(
-                -Player.Position.X - (Player.SourceRect.Width / 2),
-                -Player.Position.Y - (Player.SourceRect.Height / 2),
-                0);
-var offset = Matrix.CreateTranslation(640, 360, 0);
-Transform = position * offset; 
+*     private void UpdateMatrix()
+*     {
+*         var position = Matrix.CreateTranslation(-Player.Position.X - (Player.SourceRect.Width / 2),
+*                 -Player.Position.Y - (Player.SourceRect.Height / 2), 0);
+*                 var offset = Matrix.CreateTranslation(640, 360, 0);
+*         Transform = position * offset; 
+*     }
 
 ## How to implement this in the project
 
