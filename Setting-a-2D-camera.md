@@ -103,6 +103,8 @@ The code above needs to be refactored. It adjust the speed depending on the zoom
     }
 This code above is what makes the camera movement possible by adjusting the camera's matrix, and updating the visible areas.
 
+Understand more about how the matrix works, or how to manipulate the view [here.](http://rbwhitaker.wikidot.com/monogame-basic-matrices)
+
 ## The full code for the camera can be found here : [Source Code and author](https://community.monogame.net/t/simple-2d-camera/9135)
 
 ## Implement a moving camera that follows an object.
