@@ -1,7 +1,7 @@
-# Home: Student Name ID: 21807459
+# RPG Game using Monogame
+### Student Name ID: 21807459
 ### Course: BSc Data Science
 ### CO453 Lesson : Friday 11:30 Nick
-## RPG game using Monogame
 
 ## Camera Resources
 1. [Camera]()   
