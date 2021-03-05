@@ -11,11 +11,11 @@ As monogame is based on Microsoft's Xna framework, you might also understand mor
 There are many resources you can use to create or edit a sprite. 
 [Here](https://retro-sprite-creator.nihey.org/character/eyJiYXNlIjoiMjJiOTJhZjUifQ==) you can find an online retro sprite creator where you can customize and download your own sprite character.
 
-Other resources : 
-                  * [Piskel the Free online sprite editor](https://www.piskelapp.com/)
-                  * [Sprite Sheet Animator](https://is.si/animator/)
-                  * [Aseprite – Animated sprite editor & pixel art tool](https://www.aseprite.org/)
-                  * [BobSprite – Free Online Sprite Editor](https://www.bobsprite.com/)
+Other resources : <ol>
+                  <li>[Piskel the Free online sprite editor](https://www.piskelapp.com/)</li>
+                  <li>[Sprite Sheet Animator](https://is.si/animator/)</li>
+                  <li>[Aseprite – Animated sprite editor & pixel art tool](https://www.aseprite.org/)</li>
+                  <li>[BobSprite – Free Online Sprite Editor](https://www.bobsprite.com/)</li></ul>
 
 
 
