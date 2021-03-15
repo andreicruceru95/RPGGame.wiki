@@ -4,3 +4,4 @@
 * [Sounds](http://soundimage.org/)  -over 2000 tracks and 4000 images 
 * [Retro sprite creater](https://retro-sprite-creator.nihey.org/character/eyJiYXNlIjoiMjJiOTJhZjUifQ==)  -Custom characters
 * [Craftpix](https://craftpix.net/freebies/page/13/) - 2D and 3D assets, some free, some require purchase
+* [Itch.IO](https://itch.io/) - 2D indie games and indie games assets some free, some require purchase.
